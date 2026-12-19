@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" width="300" height="450">
+  <rect width="300" height="450" fill="#52493f"/>
+  <path d="M0 450 L300 330 L300 450 Z" fill="#dbd2c3" opacity=".16"/><path d="M0 450 L300 390 L300 450 Z" fill="#dbd2c3" opacity=".16"/>
+  <rect x="0" y="0" width="14" height="450" fill="#dbd2c3" opacity=".85"/>
+  <text x="150" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#dbd2c3">HISTORY</text>
+  <line x1="110" y1="58" x2="190" y2="58" stroke="#dbd2c3" stroke-width="2"/>
+  <text text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="29" fill="#ffffff"><tspan x="150" y="203.4">Guns, Germs,</tspan><tspan x="150" y="239.7">and Steel</tspan></text>
+  <line x1="120" y1="372" x2="180" y2="372" stroke="#dbd2c3" stroke-width="2"/>
+  <text text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#dbd2c3"><tspan x="150" y="400">Jared Diamond</tspan></text>
+</svg>

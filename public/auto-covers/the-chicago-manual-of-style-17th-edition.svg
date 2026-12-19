@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" width="300" height="450">
+  <rect width="300" height="450" fill="#3f4244"/>
+  <circle cx="20" cy="430" r="120" fill="none" stroke="#d2d3d1" stroke-opacity=".2" stroke-width="14"/><circle cx="20" cy="430" r="70" fill="none" stroke="#d2d3d1" stroke-opacity=".2" stroke-width="10"/>
+  <rect x="0" y="0" width="14" height="450" fill="#d2d3d1" opacity=".85"/>
+  <text x="150" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#d2d3d1">REFERENCE</text>
+  <line x1="110" y1="58" x2="190" y2="58" stroke="#d2d3d1" stroke-width="2"/>
+  <text text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="24" fill="#ffffff"><tspan x="150" y="190.4">The Chicago Manual</tspan><tspan x="150" y="220.4">of Style (17th</tspan><tspan x="150" y="250.4">Edition)</tspan></text>
+  <line x1="120" y1="372" x2="180" y2="372" stroke="#d2d3d1" stroke-width="2"/>
+  <text text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#d2d3d1"><tspan x="150" y="400">University of Chicago Press</tspan></text>
+</svg>

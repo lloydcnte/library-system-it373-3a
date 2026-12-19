@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" width="300" height="450">
+  <rect width="300" height="450" fill="#383e48"/>
+  <circle cx="290" cy="20" r="110" fill="#cfd3d9" opacity=".14"/><circle cx="290" cy="20" r="70" fill="#cfd3d9" opacity=".14"/>
+  <rect x="0" y="0" width="14" height="450" fill="#cfd3d9" opacity=".85"/>
+  <text x="150" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#cfd3d9">FICTION</text>
+  <line x1="110" y1="58" x2="190" y2="58" stroke="#cfd3d9" stroke-width="2"/>
+  <text text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="36" fill="#ffffff"><tspan x="150" y="223.1">Jane Eyre</tspan></text>
+  <line x1="120" y1="372" x2="180" y2="372" stroke="#cfd3d9" stroke-width="2"/>
+  <text text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#cfd3d9"><tspan x="150" y="400">Charlotte Brontë</tspan></text>
+</svg>
